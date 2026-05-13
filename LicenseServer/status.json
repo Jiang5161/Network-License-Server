@@ -1,0 +1,173 @@
+{
+  "update_time": "Wed May 13 14:49:18 2026",
+  "licenses": [
+    {
+      "serial": "3436872803",
+      "max_users": 10,
+      "tickets": [
+        {
+          "slot": 0,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 1,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 2,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 3,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 4,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 5,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 6,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 7,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 8,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 9,
+          "in_use": false,
+          "pid": 0
+        }
+      ]
+    },
+    {
+      "serial": "5142908022",
+      "max_users": 10,
+      "tickets": [
+        {
+          "slot": 0,
+          "in_use": true,
+          "pid": 49604
+        },
+        {
+          "slot": 1,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 2,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 3,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 4,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 5,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 6,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 7,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 8,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 9,
+          "in_use": false,
+          "pid": 0
+        }
+      ]
+    },
+    {
+      "serial": "7133589681",
+      "max_users": 10,
+      "tickets": [
+        {
+          "slot": 0,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 1,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 2,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 3,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 4,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 5,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 6,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 7,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 8,
+          "in_use": false,
+          "pid": 0
+        },
+        {
+          "slot": 9,
+          "in_use": false,
+          "pid": 0
+        }
+      ]
+    }
+  ]
+}
